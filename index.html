@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guardiões da APA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      /* Estilo para justificar o texto nas novas seções */
+      .text-justified {
+        text-align: justify;
+        text-justify: inter-word;
+      }
+      /* CORREÇÃO PARA O SCROLL: Garante que a seção fique visível abaixo do navbar fixo */
+      #sobre {
+        scroll-margin-top: 6rem;
+      }
+      #educacao-ambiental {
+        scroll-margin-top: 6rem;
+      }
+      #trilhas {
+        scroll-margin-top: 6rem;
+      }
+      #contato {
+        scroll-margin-top: 6rem;
+      }
+      /* Adicionado para a nova seção de mapas */
+      #mapas {
+        scroll-margin-top: 6rem;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800">
+    <header
+      class="sticky top-0 z-10 bg-white shadow-md flex justify-between items-center px-8 py-4"
+    >
+      <h1 class="text-xl font-semibold tracking-wide">GUARDIÕES DA APA</h1>
+      <nav class="hidden md:flex space-x-8 text-sm text-gray-500">
+        <a href="#" class="hover:text-black transition duration-300"
+          >projetos</a
+        >
+        <a href="#sobre" class="hover:text-black transition duration-300"
+          >sobre</a
+        >
+        <a href="#mapas" class="hover:text-black transition duration-300"
+          >mapas</a
+        >
+        <a href="#trilhas" class="hover:text-black transition duration-300"
+          >trilha ecológica virtual</a
+        >
+        <a
+          href="#educacao-ambiental"
+          class="hover:text-black transition duration-300"
+          >educação ambiental</a
+        >
+        <a href="#contato" class="hover:text-black transition duration-300"
+          >contato</a
+        >
+      </nav>
+    </header>
+
+    <section class="px-8 py-20 text-center">
+      <img
+        src="LOGO-removebg-preview.png"
+        alt="Logo Guardiões da APA"
+        class="mx-auto w-48 mb-8"
+      />
+      <h2 class="text-4xl md:text-5xl font-semibold leading-tight mb-6">
+        GUARDIÕES DA APA - JOANES IPITANGA
+      </h2>
+      <p class="max-w-3xl mx-auto text-gray-600 text-lg">
+        O projeto <strong>Guardiões da APA</strong> tem como objetivo promover
+        a conservação ambiental, educação ecológica e o engajamento das
+        comunidades locais na proteção das áreas de preservação ambiental.
+      </p>
+    </section>
+
+    <section class="px-8 py-10 bg-gray-50">
+      <div class="max-w-full mx-auto">
+        <h3 class="text-3xl font-semibold mb-6 text-center text-gray-900">
+          APA Joanes-Ipitanga: Nosso Território
+        </h3>
+        <img
+          src="MAPA.jpeg"
+          alt="Mapa da APA Joanes-Ipitanga"
+          class="w-full h-auto object-cover rounded-lg shadow-xl"
+        />
+        <p class="text-center text-gray-600 text-sm mt-4">
+          Visualização da Área de Proteção Ambiental Joanes-Ipitanga, destacando
+          sua importância ecológica na região de Simões Filho, BA.
+        </p>
+      </div>
+    </section>
+    <section class="px-8 py-10 border-t border-gray-200">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-sm">
+        <div>
+          <p class="text-gray-400 uppercase tracking-widest">Ano</p>
+          <p class="mt-1 text-gray-800">2025</p>
+        </div>
+        <div>
+          <p class="text-gray-400 uppercase tracking-widest">Local</p>
+          <p class="mt-1 text-gray-800">Simões Filho - BA, Brasil</p>
+        </div>
+        <div>
+          <p class="text-gray-400 uppercase tracking-widest">Área</p>
+          <p class="mt-1 text-gray-800">APA Joanes-Ipitanga</p>
+        </div>
+        <div>
+          <p class="text-gray-400 uppercase tracking-widest">Parceiros</p>
+          <p class="mt-1 text-gray-800">IFBA, Projeto TEIAS</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="px-16 py-20 bg-gray-50 border-y border-gray-200">
+      <div class="max-w-full mx-auto">
+        <h3 class="text-3xl font-semibold mb-6 text-center text-gray-900">
+          Sobre o Guardiões da APA
+        </h3>
+        <p class="text-gray-700 leading-relaxed text-justified mb-4">
+          O Projeto Guardiões da APA Joanes-Ipitanga é uma iniciativa de
+          extensão e pesquisa do IFBA Campus Simões Filho, focado na
+          preservação do bioma local e no desenvolvimento sustentável das
+          comunidades adjacentes. Atuamos na interface entre a educação
+          ecológica e a ação comunitária, reconhecendo a importância da Área de
+          Proteção Ambiental como um patrimônio natural essencial para o
+          equilíbrio hídrico e climático da Região Metropolitana de Salvador.
+          Nossa missão é transformar a consciência ambiental em prática efetiva
+          de conservação.
+        </p>
+        <p class="text-gray-700 leading-relaxed text-justified">
+          Com o apoio de parceiros estratégicos como o Projeto TEIAS, o
+          Guardiões da APA organiza trilhas interpretativas, oficinas de
+          reciclagem e monitoramento da biodiversidade. O projeto visa não
+          apenas proteger a fauna e a flora, mas também empoderar os moradores
+          locais, capacitando-os para que se tornem fiscais e promotores ativos
+          da sustentabilidade em seus territórios. Acreditamos que a
+          conservação só é eficaz quando é inclusiva e participativa.
+        </p>
+      </div>
+    </section>
+
+    <section class="px-8 py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <img
+          src="JUNTOS.jpeg"
+          alt="Equipe Guardiões da APA"
+          class="w-full h-96 object-cover rounded-lg shadow-xl"
+        />
+        <div
+          class="bg-gray-200 h-96 flex items-center justify-center rounded-lg shadow-xl"
+        >
+          <p class="text-gray-600 font-medium">Outra Imagem Relevante</p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="educacao-ambiental"
+      class="px-16 py-20 border-t border-gray-200"
+    >
+      <div class="max-w-full mx-auto">
+        <h3 class="text-3xl font-semibold mb-6 text-center text-gray-900">
+          Educação Ambiental e Cidadania
+        </h3>
+        <p class="text-gray-700 leading-relaxed text-justified mb-4">
+          A educação ambiental é o pilar fundamental do Guardiões da APA. Nossas
+          ações buscam despertar a consciência ecológica através de metodologias
+          ativas e vivenciais. Promovemos a interpretação da biodiversidade em
+          campo, o conhecimento sobre a importância da APA Joanes-Ipitanga como
+          provedora de serviços ecossistêmicos essenciais para a região de
+          Simões Filho.
+        </p>
+        <p class="text-gray-700 leading-relaxed text-justified">
+          Desenvolvemos materiais educativos, realizamos palestras e fazemos
+          plantio de mudas com os estudantes. O objetivo é estabelecer uma
+          cultura de sustentabilidade, capacitando a comunidade para a gestão de
+          recursos naturais e estimulando o exercício da cidadania ativa na
+          fiscalização e denúncia de crimes ambientais. Entendemos que só
+          protegemos aquilo que valorizamos e conhecemos.
+        </p>
+      </div>
+    </section>
+
+    <section id="mapas" class="px-8 py-20 bg-white border-t border-gray-200">
+      <div class="max-w-5xl mx-auto text-center">
+        <h3 class="text-3xl font-semibold mb-4 text-gray-900">Nossos Mapas</h3>
+        <p class="text-gray-600 mb-12">
+          Aqui você encontrará mapas detalhados e interativos da APA
+          Joanes-Ipitanga, mostrando aspectos geográficos, de biodiversidade,
+          recursos hídricos e áreas de interesse para conservação.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+          <div
+            class="bg-gray-200 h-64 flex items-center justify-center rounded-lg shadow-md"
+          >
+            <p class="text-gray-600 font-medium">1. Mapa Topográfico</p>
+          </div>
+
+          <div
+            class="bg-gray-200 h-64 flex items-center justify-center rounded-lg shadow-md"
+          >
+            <p class="text-gray-600 font-medium">2. Mapa de Vegetação</p>
+          </div>
+
+          <div
+            class="bg-gray-200 h-64 flex items-center justify-center rounded-lg shadow-md"
+          >
+            <p class="text-gray-600 font-medium">3. Mapa Hídrico</p>
+          </div>
+
+          <div
+            class="bg-gray-200 h-64 flex items-center justify-center rounded-lg shadow-md"
+          >
+            <p class="text-gray-600 font-medium">4. Mapa de Fauna</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="trilhas" class="px-8 py-20 bg-gray-50 border-t border-gray-200">
+      <div class="max-w-5xl mx-auto text-center">
+        <h3 class="text-3xl font-semibold mb-4 text-gray-900">
+          Trilhas Ecológicas Virtuais
+        </h3>
+        <p class="text-gray-600 mb-12">
+          Explore a APA Joanes-Ipitanga de forma interativa. Esta seção será
+          nosso acervo de experiências digitais, mapas interativos e vídeos das
+          trilhas para estudos e apreciação da biodiversidade local.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+          <div
+            class="bg-gray-200 h-64 flex items-center justify-center rounded-lg shadow-md"
+          >
+            <p class="text-gray-600 font-medium">1. Vista Panorâmica (Em breve)</p>
+          </div>
+
+          <div
+            class="bg-gray-200 h-64 flex items-center justify-center rounded-lg shadow-md"
+          >
+            <p class="text-gray-600 font-medium">2. Flora Local</p>
+          </div>
+
+          <div
+            class="bg-gray-200 h-64 flex items-center justify-center rounded-lg shadow-md"
+          >
+            <p class="text-gray-600 font-medium">3. Monitoramento Hídrico</p>
+          </div>
+
+          <div
+            class="bg-gray-200 h-64 flex items-center justify-center rounded-lg shadow-md"
+          >
+            <p class="text-gray-600 font-medium">4. Vídeo da Trilha</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="px-8 py-20 border-t border-gray-200">
+      <div class="max-w-4xl mx-auto">
+        <h3 class="text-3xl font-semibold mb-10 text-center text-gray-900">
+          Entre em Contato
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div>
+            <h4 class="text-xl font-medium mb-4">Envie uma Mensagem</h4>
+            <form action="#" method="POST" class="space-y-4">
+              <input
+                type="text"
+                placeholder="Seu Nome"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-green-500 focus:border-green-500"
+                required
+              />
+              <input
+                type="email"
+                placeholder="Seu Email"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-green-500 focus:border-green-500"
+                required
+              />
+              <textarea
+                placeholder="Sua Mensagem / Dúvida"
+                rows="4"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-green-500 focus:border-green-500"
+                required
+              ></textarea>
+              <button
+                type="submit"
+                class="w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition duration-300"
+              >
+                Enviar
+              </button>
+            </form>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-medium mb-4">Nossa Localização e Redes</h4>
+            <p class="text-gray-600 mb-6">
+              O projeto é sediado no Instituto Federal de Educação, Ciência e
+              Tecnologia da Bahia (IFBA), Campus Simões Filho.
+            </p>
+
+            <div class="space-y-3">
+              <p class="text-gray-800 font-semibold">Endereço:</p>
+              <p class="text-gray-600">
+                R. Vital Brasil, 1394-1908 - Pitanguinha Simões Filho - BA,
+                43700-000
+              </p>
+
+              <p class="text-gray-800 font-semibold pt-2">
+                Redes do IFBA Campus Simões Filho:
+              </p>
+              <div class="flex flex-col space-y-2">
+                <a
+                  href="https://portal.ifba.edu.br/simoesfilho"
+                  target="_blank"
+                  class="text-blue-600 hover:text-blue-800 transition duration-300"
+                >
+                  🌐 Site Oficial do IFBA-SF
+                </a>
+                <a
+                  href="LINK_DO_INSTAGRAM_DO_IFBA"
+                  target="_blank"
+                  class="text-pink-600 hover:text-pink-800 transition duration-300"
+                >
+                  📸 Instagram
+                </a>
+                <a
+                  href="LINK_DO_YOUTUBE_DO_IFBA"
+                  target="_blank"
+                  class="text-red-600 hover:text-red-800 transition duration-300"
+                >
+                  ▶️ YouTube
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="px-8 py-12 border-t border-gray-200 bg-gray-100 text-sm text-gray-500 text-center"
+    >
+      <p>
+        © 2025 Guardiões da APA — Todos os direitos reservados. Projeto de
+        Extensão IFBA Campus Simões Filho.
+      </p>
+    </footer>
+  </body>
+</html>
